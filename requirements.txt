@@ -3,10 +3,13 @@ transformers
 datasets
 trl
 accelerate
-peft
+peft==0.11.1
 scikit-learn
 pandas
 numpy
 matplotlib
 jupyter
 sentencepiece
+scipy
+ipykernel
+tqdm
